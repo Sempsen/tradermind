@@ -1,0 +1,2 @@
+# tradermind
+trader's agent
